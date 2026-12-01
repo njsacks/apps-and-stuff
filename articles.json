@@ -1,33 +1,45 @@
 [
   {
-    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-    "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+    "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 30 Nov 2026 11:16:07 +0530"
+    "pubDate": "Mon, 30 Nov 2026 23:23:41 +0530"
   },
   {
-    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-    "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+    "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
     "source": "The Hacker News",
-    "pubDate": "Sat, 28 Nov 2026 13:38:11 +0530"
+    "pubDate": "Mon, 30 Nov 2026 22:08:52 +0530"
   },
   {
-    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-    "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+    "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
     "source": "The Hacker News",
-    "pubDate": "Fri, 27 Nov 2026 22:06:11 +0530"
+    "pubDate": "Mon, 30 Nov 2026 21:32:56 +0530"
   },
   {
-    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-    "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+    "title": "\u26a1 Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+    "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
     "source": "The Hacker News",
-    "pubDate": "Fri, 27 Nov 2026 17:19:34 +0530"
+    "pubDate": "Mon, 30 Nov 2026 20:46:38 +0530"
   },
   {
-    "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-    "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
+    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+    "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
     "source": "The Hacker News",
-    "pubDate": "Fri, 27 Nov 2026 16:02:18 +0530"
+    "pubDate": "Mon, 30 Nov 2026 17:53:02 +0530"
+  },
+  {
+    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+    "source": "CISA Alerts",
+    "pubDate": "Mon, 30 Nov 26 12:00:00 +0000"
+  },
+  {
+    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+    "source": "CISA Alerts",
+    "pubDate": "Mon, 30 Nov 26 12:00:00 +0000"
   },
   {
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -42,20 +54,8 @@
     "pubDate": "Wed, 25 Nov 26 12:00:00 +0000"
   },
   {
-    "title": "AutomationDirect C-More EA9 Programming Software",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-    "source": "CISA Alerts",
-    "pubDate": "Tue, 24 Nov 26 12:00:00 +0000"
-  },
-  {
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
     "link": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "source": "CISA Alerts",
-    "pubDate": "Tue, 24 Nov 26 12:00:00 +0000"
-  },
-  {
-    "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
     "source": "CISA Alerts",
     "pubDate": "Tue, 24 Nov 26 12:00:00 +0000"
   }
