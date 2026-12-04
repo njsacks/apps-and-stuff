@@ -1,33 +1,39 @@
 [
   {
-    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-    "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+    "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 03 Dec 2026 11:14:47 +0530"
+    "pubDate": "Fri, 04 Dec 2026 12:38:57 +0530"
   },
   {
-    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-    "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+    "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 02 Dec 2026 21:00:43 +0530"
+    "pubDate": "Fri, 04 Dec 2026 09:49:14 +0530"
   },
   {
-    "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-    "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 02 Dec 2026 20:27:04 +0530"
+    "pubDate": "Thu, 03 Dec 2026 23:53:43 +0530"
   },
   {
-    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-    "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+    "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 02 Dec 2026 19:00:23 +0530"
+    "pubDate": "Thu, 03 Dec 2026 23:15:35 +0530"
   },
   {
-    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-    "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+    "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 02 Dec 2026 17:00:00 +0530"
+    "pubDate": "Thu, 03 Dec 2026 23:13:10 +0530"
+  },
+  {
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": "CISA Alerts",
+    "pubDate": "Thu, 03 Dec 26 12:00:00 +0000"
   },
   {
     "title": "Defense Critical Infrastructure Community Coordination Guide",
@@ -52,11 +58,5 @@
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
     "source": "CISA Alerts",
     "pubDate": "Tue, 01 Dec 26 12:00:00 +0000"
-  },
-  {
-    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-    "source": "CISA Alerts",
-    "pubDate": "Mon, 30 Nov 26 12:00:00 +0000"
   }
 ]
