@@ -1,62 +1,62 @@
 [
   {
-    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+    "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 07 Dec 2026 23:20:04 +0530"
+    "pubDate": "Tue, 08 Dec 2026 17:09:46 +0530"
   },
   {
-    "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-    "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+    "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 07 Dec 2026 21:42:42 +0530"
+    "pubDate": "Tue, 08 Dec 2026 16:50:18 +0530"
   },
   {
-    "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
-    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+    "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 07 Dec 2026 19:14:30 +0530"
+    "pubDate": "Tue, 08 Dec 2026 16:19:13 +0530"
   },
   {
-    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+    "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+    "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 07 Dec 2026 18:26:26 +0530"
+    "pubDate": "Tue, 08 Dec 2026 14:18:17 +0530"
   },
   {
-    "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+    "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 07 Dec 2026 17:09:40 +0530"
+    "pubDate": "Tue, 08 Dec 2026 13:14:42 +0530"
   },
   {
-    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "title": "Siemens Mendix OIDC Provider",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
     "source": "CISA Alerts",
-    "pubDate": "Mon, 07 Dec 26 12:00:00 +0000"
+    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "title": "CISA Malcolm",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
     "source": "CISA Alerts",
-    "pubDate": "Fri, 04 Dec 26 12:00:00 +0000"
+    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "title": "Hitachi Energy RTU500 series CMU",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
     "source": "CISA Alerts",
-    "pubDate": "Thu, 03 Dec 26 12:00:00 +0000"
+    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Defense Critical Infrastructure Community Coordination Guide",
-    "link": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+    "title": "Siemens Desigo CC, Siveillance Control",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
     "source": "CISA Alerts",
-    "pubDate": "Wed, 02 Dec 26 12:00:00 +0000"
+    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Nextgen Healthcare Mirth Connect",
-    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "title": "CEFALY Connected",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
     "source": "CISA Alerts",
-    "pubDate": "Tue, 01 Dec 26 12:00:00 +0000"
+    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
   }
 ]
