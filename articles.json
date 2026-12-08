@@ -1,33 +1,39 @@
 [
   {
-    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-    "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+    "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
     "source": "The Hacker News",
-    "pubDate": "Sat, 05 Dec 2026 23:42:30 +0530"
+    "pubDate": "Mon, 07 Dec 2026 23:20:04 +0530"
   },
   {
-    "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-    "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+    "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
     "source": "The Hacker News",
-    "pubDate": "Sat, 05 Dec 2026 22:58:53 +0530"
+    "pubDate": "Mon, 07 Dec 2026 21:42:42 +0530"
   },
   {
-    "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-    "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+    "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
+    "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
     "source": "The Hacker News",
-    "pubDate": "Sat, 05 Dec 2026 16:47:01 +0530"
+    "pubDate": "Mon, 07 Dec 2026 19:14:30 +0530"
   },
   {
-    "title": "The State of Cybersecurity in the Age of AI",
-    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
     "source": "The Hacker News",
-    "pubDate": "Sat, 05 Dec 2026 16:46:48 +0530"
+    "pubDate": "Mon, 07 Dec 2026 18:26:26 +0530"
   },
   {
-    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+    "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
     "source": "The Hacker News",
-    "pubDate": "Sat, 05 Dec 2026 16:34:59 +0530"
+    "pubDate": "Mon, 07 Dec 2026 17:09:40 +0530"
+  },
+  {
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": "CISA Alerts",
+    "pubDate": "Mon, 07 Dec 26 12:00:00 +0000"
   },
   {
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -50,12 +56,6 @@
   {
     "title": "Nextgen Healthcare Mirth Connect",
     "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-    "source": "CISA Alerts",
-    "pubDate": "Tue, 01 Dec 26 12:00:00 +0000"
-  },
-  {
-    "title": "OFFIS DCMTK (DICOM Toolkit)",
-    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
     "source": "CISA Alerts",
     "pubDate": "Tue, 01 Dec 26 12:00:00 +0000"
   }
