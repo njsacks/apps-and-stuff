@@ -1,33 +1,45 @@
 [
   {
-    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-    "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+    "title": "The Hacker's Toolkit Is Already on Your Endpoints \u2014 This Webinar Shows How to Spot It",
+    "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 09 Dec 2026 22:58:54 +0530"
+    "pubDate": "Thu, 10 Dec 2026 16:49:29 +0530"
   },
   {
-    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-    "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+    "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 09 Dec 2026 20:24:01 +0530"
+    "pubDate": "Thu, 10 Dec 2026 16:15:54 +0530"
   },
   {
-    "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-    "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+    "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 09 Dec 2026 19:57:04 +0530"
+    "pubDate": "Thu, 10 Dec 2026 12:57:01 +0530"
   },
   {
-    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-    "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+    "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 09 Dec 2026 18:10:00 +0530"
+    "pubDate": "Thu, 10 Dec 2026 12:11:22 +0530"
   },
   {
-    "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-    "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 09 Dec 2026 17:00:00 +0530"
+    "pubDate": "Thu, 10 Dec 2026 11:55:53 +0530"
+  },
+  {
+    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+    "source": "CISA Alerts",
+    "pubDate": "Wed, 09 Dec 26 12:00:00 +0000"
+  },
+  {
+    "title": "Siemens Industrial Edge Management Pro/Virtual",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+    "source": "CISA Alerts",
+    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
     "title": "Siemens Mendix OIDC Provider",
@@ -36,26 +48,14 @@
     "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "CISA Malcolm",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-    "source": "CISA Alerts",
-    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
-  },
-  {
-    "title": "Hitachi Energy RTU500 series CMU",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-    "source": "CISA Alerts",
-    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
-  },
-  {
-    "title": "Siemens Desigo CC, Siveillance Control",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-    "source": "CISA Alerts",
-    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
-  },
-  {
     "title": "CEFALY Connected",
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+    "source": "CISA Alerts",
+    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
+  },
+  {
+    "title": "Siemens Mendix Runtime",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
     "source": "CISA Alerts",
     "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
   }
