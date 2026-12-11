@@ -1,62 +1,62 @@
 [
   {
-    "title": "The Hacker's Toolkit Is Already on Your Endpoints \u2014 This Webinar Shows How to Spot It",
-    "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+    "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 10 Dec 2026 16:49:29 +0530"
+    "pubDate": "Fri, 11 Dec 2026 13:43:21 +0530"
   },
   {
-    "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-    "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+    "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 10 Dec 2026 16:15:54 +0530"
+    "pubDate": "Fri, 11 Dec 2026 12:49:57 +0530"
   },
   {
-    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-    "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+    "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 10 Dec 2026 12:57:01 +0530"
+    "pubDate": "Fri, 11 Dec 2026 12:36:30 +0530"
   },
   {
-    "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-    "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+    "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 10 Dec 2026 12:11:22 +0530"
+    "pubDate": "Fri, 11 Dec 2026 12:05:13 +0530"
   },
   {
-    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 10 Dec 2026 11:55:53 +0530"
+    "pubDate": "Fri, 11 Dec 2026 10:33:54 +0530"
   },
   {
-    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
     "source": "CISA Alerts",
-    "pubDate": "Wed, 09 Dec 26 12:00:00 +0000"
+    "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Siemens Industrial Edge Management Pro/Virtual",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+    "title": "Systerel S2OPC",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
     "source": "CISA Alerts",
-    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
+    "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Siemens Mendix OIDC Provider",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+    "title": "Sunhillo Sureline",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
     "source": "CISA Alerts",
-    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
+    "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "CEFALY Connected",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+    "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
     "source": "CISA Alerts",
-    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
+    "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Siemens Mendix Runtime",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+    "title": "Dynon SkyView HDX EFIS",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
     "source": "CISA Alerts",
-    "pubDate": "Tue, 08 Dec 26 12:00:00 +0000"
+    "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
   }
 ]
