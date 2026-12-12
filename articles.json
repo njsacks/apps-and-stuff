@@ -1,33 +1,33 @@
 [
   {
+    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "source": "The Hacker News",
+    "pubDate": "Sat, 12 Dec 2026 17:18:35 +0530"
+  },
+  {
+    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "source": "The Hacker News",
+    "pubDate": "Sat, 12 Dec 2026 16:23:27 +0530"
+  },
+  {
+    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "source": "The Hacker News",
+    "pubDate": "Sat, 12 Dec 2026 15:40:06 +0530"
+  },
+  {
+    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "source": "The Hacker News",
+    "pubDate": "Sat, 12 Dec 2026 15:14:28 +0530"
+  },
+  {
     "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
     "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
     "source": "The Hacker News",
     "pubDate": "Fri, 11 Dec 2026 22:11:37 +0530"
-  },
-  {
-    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-    "source": "The Hacker News",
-    "pubDate": "Fri, 11 Dec 2026 19:07:18 +0530"
-  },
-  {
-    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-    "source": "The Hacker News",
-    "pubDate": "Fri, 11 Dec 2026 18:10:00 +0530"
-  },
-  {
-    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-    "source": "The Hacker News",
-    "pubDate": "Fri, 11 Dec 2026 17:30:03 +0530"
-  },
-  {
-    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-    "source": "The Hacker News",
-    "pubDate": "Fri, 11 Dec 2026 14:49:37 +0530"
   },
   {
     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
