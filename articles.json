@@ -1,33 +1,39 @@
 [
   {
-    "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-    "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
     "source": "The Hacker News",
-    "pubDate": "Fri, 11 Dec 2026 13:43:21 +0530"
+    "pubDate": "Fri, 11 Dec 2026 22:11:37 +0530"
   },
   {
-    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-    "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
     "source": "The Hacker News",
-    "pubDate": "Fri, 11 Dec 2026 12:49:57 +0530"
+    "pubDate": "Fri, 11 Dec 2026 19:07:18 +0530"
   },
   {
-    "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-    "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+    "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
     "source": "The Hacker News",
-    "pubDate": "Fri, 11 Dec 2026 12:36:30 +0530"
+    "pubDate": "Fri, 11 Dec 2026 18:10:00 +0530"
   },
   {
-    "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-    "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
     "source": "The Hacker News",
-    "pubDate": "Fri, 11 Dec 2026 12:05:13 +0530"
+    "pubDate": "Fri, 11 Dec 2026 17:30:03 +0530"
   },
   {
-    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
     "source": "The Hacker News",
-    "pubDate": "Fri, 11 Dec 2026 10:33:54 +0530"
+    "pubDate": "Fri, 11 Dec 2026 14:49:37 +0530"
+  },
+  {
+    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": "CISA Alerts",
+    "pubDate": "Fri, 11 Dec 26 12:00:00 +0000"
   },
   {
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -50,12 +56,6 @@
   {
     "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-    "source": "CISA Alerts",
-    "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
-  },
-  {
-    "title": "Dynon SkyView HDX EFIS",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
     "source": "CISA Alerts",
     "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
   }
