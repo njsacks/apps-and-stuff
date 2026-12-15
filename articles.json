@@ -1,33 +1,39 @@
 [
   {
-    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+    "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
     "source": "The Hacker News",
-    "pubDate": "Sun, 13 Dec 2026 11:44:43 +0530"
+    "pubDate": "Mon, 14 Dec 2026 22:31:55 +0530"
   },
   {
-    "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-    "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+    "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
+    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
     "source": "The Hacker News",
-    "pubDate": "Sat, 12 Dec 2026 17:18:35 +0530"
+    "pubDate": "Mon, 14 Dec 2026 22:22:05 +0530"
   },
   {
-    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-    "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+    "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
     "source": "The Hacker News",
-    "pubDate": "Sat, 12 Dec 2026 16:23:27 +0530"
+    "pubDate": "Mon, 14 Dec 2026 21:07:39 +0530"
   },
   {
-    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-    "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
     "source": "The Hacker News",
-    "pubDate": "Sat, 12 Dec 2026 15:40:06 +0530"
+    "pubDate": "Mon, 14 Dec 2026 18:46:33 +0530"
   },
   {
-    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
     "source": "The Hacker News",
-    "pubDate": "Sat, 12 Dec 2026 15:14:28 +0530"
+    "pubDate": "Mon, 14 Dec 2026 18:46:08 +0530"
+  },
+  {
+    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises\u2019 Cybersecurity Capabilities",
+    "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+    "source": "CISA Alerts",
+    "pubDate": "Mon, 14 Dec 26 12:00:00 +0000"
   },
   {
     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -50,12 +56,6 @@
   {
     "title": "Sunhillo Sureline",
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-    "source": "CISA Alerts",
-    "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
-  },
-  {
-    "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
     "source": "CISA Alerts",
     "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
   }
