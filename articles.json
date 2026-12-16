@@ -1,62 +1,62 @@
 [
   {
-    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-    "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 14 Dec 2026 22:31:55 +0530"
+    "pubDate": "Tue, 15 Dec 2026 21:52:43 +0530"
   },
   {
-    "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
-    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+    "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 14 Dec 2026 22:22:05 +0530"
+    "pubDate": "Tue, 15 Dec 2026 21:40:25 +0530"
   },
   {
-    "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-    "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+    "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+    "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 14 Dec 2026 21:07:39 +0530"
+    "pubDate": "Tue, 15 Dec 2026 19:57:17 +0530"
   },
   {
-    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+    "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 14 Dec 2026 18:46:33 +0530"
+    "pubDate": "Tue, 15 Dec 2026 18:10:00 +0530"
   },
   {
-    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+    "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+    "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 14 Dec 2026 18:46:08 +0530"
+    "pubDate": "Tue, 15 Dec 2026 18:05:00 +0530"
   },
   {
-    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises\u2019 Cybersecurity Capabilities",
-    "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+    "title": "Siemens Polarion",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
     "source": "CISA Alerts",
-    "pubDate": "Mon, 14 Dec 26 12:00:00 +0000"
+    "pubDate": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "title": "Siemens COMOS",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
     "source": "CISA Alerts",
-    "pubDate": "Fri, 11 Dec 26 12:00:00 +0000"
+    "pubDate": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "title": "Siemens WIBU CodeMeter Runtime",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
     "source": "CISA Alerts",
-    "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
+    "pubDate": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Systerel S2OPC",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "title": "Schneider Electric PowerLogic Engineering Suite",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
     "source": "CISA Alerts",
-    "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
+    "pubDate": "Tue, 15 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Sunhillo Sureline",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+    "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
     "source": "CISA Alerts",
-    "pubDate": "Thu, 10 Dec 26 12:00:00 +0000"
+    "pubDate": "Tue, 15 Dec 26 12:00:00 +0000"
   }
 ]
