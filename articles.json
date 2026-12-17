@@ -1,62 +1,62 @@
 [
   {
-    "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-    "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+    "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 17 Dec 2026 14:17:35 +0530"
+    "pubDate": "Fri, 18 Dec 2026 01:18:21 +0530"
   },
   {
-    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 17 Dec 2026 14:06:28 +0530"
+    "pubDate": "Fri, 18 Dec 2026 00:25:47 +0530"
   },
   {
-    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-    "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+    "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 17 Dec 2026 14:00:11 +0530"
+    "pubDate": "Thu, 17 Dec 2026 20:25:00 +0530"
   },
   {
-    "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-    "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 17 Dec 2026 13:31:26 +0530"
+    "pubDate": "Thu, 17 Dec 2026 20:19:19 +0530"
   },
   {
-    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-    "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
     "source": "The Hacker News",
-    "pubDate": "Thu, 17 Dec 2026 12:44:15 +0530"
+    "pubDate": "Thu, 17 Dec 2026 19:54:20 +0530"
   },
   {
-    "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+    "title": "Inductive Automation Ignition",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
     "source": "CISA Alerts",
-    "pubDate": "Wed, 16 Dec 26 12:00:00 +0000"
+    "pubDate": "Thu, 17 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Siemens Polarion",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+    "title": "Lantronix Inc. EDS5000",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
     "source": "CISA Alerts",
-    "pubDate": "Tue, 15 Dec 26 12:00:00 +0000"
+    "pubDate": "Thu, 17 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Siemens COMOS",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+    "title": "DPS Telecom NetGuardian832-G5",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
     "source": "CISA Alerts",
-    "pubDate": "Tue, 15 Dec 26 12:00:00 +0000"
+    "pubDate": "Thu, 17 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Siemens WIBU CodeMeter Runtime",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+    "title": "Crebri Technologies ERP",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
     "source": "CISA Alerts",
-    "pubDate": "Tue, 15 Dec 26 12:00:00 +0000"
+    "pubDate": "Thu, 17 Dec 26 12:00:00 +0000"
   },
   {
-    "title": "Schneider Electric PowerLogic Engineering Suite",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+    "title": "Tenda Technology Co. HG15",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
     "source": "CISA Alerts",
-    "pubDate": "Tue, 15 Dec 26 12:00:00 +0000"
+    "pubDate": "Thu, 17 Dec 26 12:00:00 +0000"
   }
 ]
