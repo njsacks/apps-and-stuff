@@ -1,33 +1,33 @@
 [
   {
-    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
     "source": "The Hacker News",
-    "pubDate": "Tue, 22 Dec 2026 23:12:41 +0530"
+    "pubDate": "Wed, 23 Dec 2026 18:26:04 +0530"
   },
   {
-    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-    "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+    "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
     "source": "The Hacker News",
-    "pubDate": "Tue, 22 Dec 2026 23:01:20 +0530"
+    "pubDate": "Wed, 23 Dec 2026 17:46:48 +0530"
   },
   {
-    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
     "source": "The Hacker News",
-    "pubDate": "Tue, 22 Dec 2026 20:23:38 +0530"
+    "pubDate": "Wed, 23 Dec 2026 17:39:21 +0530"
   },
   {
-    "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-    "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+    "title": "Why Helpdesk Verification Has to Work Both Ways",
+    "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
     "source": "The Hacker News",
-    "pubDate": "Tue, 22 Dec 2026 17:31:04 +0530"
+    "pubDate": "Wed, 23 Dec 2026 17:13:04 +0530"
   },
   {
-    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-    "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
     "source": "The Hacker News",
-    "pubDate": "Tue, 22 Dec 2026 17:30:00 +0530"
+    "pubDate": "Wed, 23 Dec 2026 17:11:17 +0530"
   },
   {
     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
