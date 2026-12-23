@@ -1,33 +1,39 @@
 [
   {
-    "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-    "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+    "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 23 Dec 2026 18:26:04 +0530"
+    "pubDate": "Thu, 24 Dec 2026 01:06:16 +0530"
   },
   {
-    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-    "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 23 Dec 2026 17:46:48 +0530"
+    "pubDate": "Wed, 23 Dec 2026 22:20:51 +0530"
   },
   {
-    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-    "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 23 Dec 2026 17:39:21 +0530"
+    "pubDate": "Wed, 23 Dec 2026 21:39:00 +0530"
   },
   {
-    "title": "Why Helpdesk Verification Has to Work Both Ways",
-    "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+    "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 23 Dec 2026 17:13:04 +0530"
+    "pubDate": "Wed, 23 Dec 2026 21:13:25 +0530"
   },
   {
-    "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-    "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
     "source": "The Hacker News",
-    "pubDate": "Wed, 23 Dec 2026 17:11:17 +0530"
+    "pubDate": "Wed, 23 Dec 2026 20:59:06 +0530"
+  },
+  {
+    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "source": "CISA Alerts",
+    "pubDate": "Wed, 23 Dec 26 12:00:00 +0000"
   },
   {
     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -50,12 +56,6 @@
   {
     "title": "Lantronix Inc. EDS5000",
     "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-    "source": "CISA Alerts",
-    "pubDate": "Thu, 17 Dec 26 12:00:00 +0000"
-  },
-  {
-    "title": "DPS Telecom NetGuardian832-G5",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
     "source": "CISA Alerts",
     "pubDate": "Thu, 17 Dec 26 12:00:00 +0000"
   }
