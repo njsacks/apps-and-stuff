@@ -1,5 +1,23 @@
 [
   {
+    "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "source": "The Hacker News",
+    "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530"
+  },
+  {
+    "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+    "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+    "source": "The Hacker News",
+    "pubDate": "Thu, 24 Dec 2026 19:39:37 +0530"
+  },
+  {
+    "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+    "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+    "source": "The Hacker News",
+    "pubDate": "Thu, 24 Dec 2026 19:36:20 +0530"
+  },
+  {
     "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
     "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
     "source": "The Hacker News",
@@ -10,24 +28,6 @@
     "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
     "source": "The Hacker News",
     "pubDate": "Thu, 24 Dec 2026 14:54:16 +0530"
-  },
-  {
-    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-    "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-    "source": "The Hacker News",
-    "pubDate": "Thu, 24 Dec 2026 12:02:03 +0530"
-  },
-  {
-    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-    "source": "The Hacker News",
-    "pubDate": "Thu, 24 Dec 2026 11:18:28 +0530"
-  },
-  {
-    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-    "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-    "source": "The Hacker News",
-    "pubDate": "Thu, 24 Dec 2026 01:06:16 +0530"
   },
   {
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
