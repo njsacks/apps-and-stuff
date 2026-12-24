@@ -1,33 +1,33 @@
 [
   {
+    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+    "source": "The Hacker News",
+    "pubDate": "Thu, 24 Dec 2026 14:54:19 +0530"
+  },
+  {
+    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+    "source": "The Hacker News",
+    "pubDate": "Thu, 24 Dec 2026 14:54:16 +0530"
+  },
+  {
+    "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+    "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "source": "The Hacker News",
+    "pubDate": "Thu, 24 Dec 2026 12:02:03 +0530"
+  },
+  {
+    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "source": "The Hacker News",
+    "pubDate": "Thu, 24 Dec 2026 11:18:28 +0530"
+  },
+  {
     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
     "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
     "source": "The Hacker News",
     "pubDate": "Thu, 24 Dec 2026 01:06:16 +0530"
-  },
-  {
-    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-    "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-    "source": "The Hacker News",
-    "pubDate": "Wed, 23 Dec 2026 22:20:51 +0530"
-  },
-  {
-    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-    "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-    "source": "The Hacker News",
-    "pubDate": "Wed, 23 Dec 2026 21:39:00 +0530"
-  },
-  {
-    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-    "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-    "source": "The Hacker News",
-    "pubDate": "Wed, 23 Dec 2026 21:13:25 +0530"
-  },
-  {
-    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-    "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-    "source": "The Hacker News",
-    "pubDate": "Wed, 23 Dec 2026 20:59:06 +0530"
   },
   {
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
