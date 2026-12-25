@@ -1,5 +1,23 @@
 [
   {
+    "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+    "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "source": "The Hacker News",
+    "pubDate": "Fri, 25 Dec 2026 23:58:52 +0530"
+  },
+  {
+    "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "source": "The Hacker News",
+    "pubDate": "Fri, 25 Dec 2026 22:49:21 +0530"
+  },
+  {
+    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+    "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "source": "The Hacker News",
+    "pubDate": "Fri, 25 Dec 2026 21:23:47 +0530"
+  },
+  {
     "title": " Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
     "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
     "source": "The Hacker News",
@@ -10,24 +28,6 @@
     "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
     "source": "The Hacker News",
     "pubDate": "Fri, 25 Dec 2026 14:45:38 +0530"
-  },
-  {
-    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-    "source": "The Hacker News",
-    "pubDate": "Fri, 25 Dec 2026 12:23:34 +0530"
-  },
-  {
-    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-    "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-    "source": "The Hacker News",
-    "pubDate": "Fri, 25 Dec 2026 11:39:38 +0530"
-  },
-  {
-    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-    "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-    "source": "The Hacker News",
-    "pubDate": "Fri, 25 Dec 2026 11:16:28 +0530"
   },
   {
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
