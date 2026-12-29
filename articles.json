@@ -1,33 +1,33 @@
 [
   {
-    "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-    "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 28 Dec 2026 22:30:39 +0530"
+    "pubDate": "Tue, 29 Dec 2026 18:16:39 +0530"
   },
   {
-    "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-    "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+    "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 28 Dec 2026 21:57:40 +0530"
+    "pubDate": "Tue, 29 Dec 2026 18:01:15 +0530"
   },
   {
-    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-    "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+    "title": "A Defensive Framework to Mitigate Agentic Attacks",
+    "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 28 Dec 2026 21:39:24 +0530"
+    "pubDate": "Tue, 29 Dec 2026 17:45:11 +0530"
   },
   {
-    "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-    "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+    "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 28 Dec 2026 21:34:50 +0530"
+    "pubDate": "Tue, 29 Dec 2026 17:33:05 +0530"
   },
   {
-    "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-    "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
     "source": "The Hacker News",
-    "pubDate": "Mon, 28 Dec 2026 21:17:05 +0530"
+    "pubDate": "Tue, 29 Dec 2026 13:20:25 +0530"
   },
   {
     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
