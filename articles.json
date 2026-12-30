@@ -1,5 +1,17 @@
 [
   {
+    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "source": "The Hacker News",
+    "pubDate": "Wed, 30 Dec 2026 20:48:58 +0530"
+  },
+  {
+    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "source": "The Hacker News",
+    "pubDate": "Wed, 30 Dec 2026 20:37:26 +0530"
+  },
+  {
     "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
     "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
     "source": "The Hacker News",
@@ -18,16 +30,10 @@
     "pubDate": "Wed, 30 Dec 2026 10:48:45 +0530"
   },
   {
-    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-    "source": "The Hacker News",
-    "pubDate": "Wed, 30 Dec 2026 08:08:42 +0530"
-  },
-  {
-    "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-    "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-    "source": "The Hacker News",
-    "pubDate": "Tue, 29 Dec 2026 21:41:48 +0530"
+    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "source": "CISA Alerts",
+    "pubDate": "Wed, 30 Dec 26 12:00:00 +0000"
   },
   {
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -52,11 +58,5 @@
     "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
     "source": "CISA Alerts",
     "pubDate": "Tue, 22 Dec 26 12:00:00 +0000"
-  },
-  {
-    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-    "source": "CISA Alerts",
-    "pubDate": "Fri, 18 Dec 26 12:00:00 +0000"
   }
 ]
