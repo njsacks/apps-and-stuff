@@ -1,5 +1,23 @@
 [
   {
+    "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+    "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+    "source": "The Hacker News",
+    "pubDate": "Wed, 30 Dec 2026 17:12:48 +0530"
+  },
+  {
+    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+    "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+    "source": "The Hacker News",
+    "pubDate": "Wed, 30 Dec 2026 13:27:59 +0530"
+  },
+  {
+    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+    "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "source": "The Hacker News",
+    "pubDate": "Wed, 30 Dec 2026 10:48:45 +0530"
+  },
+  {
     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
     "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
     "source": "The Hacker News",
@@ -10,24 +28,6 @@
     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
     "source": "The Hacker News",
     "pubDate": "Tue, 29 Dec 2026 21:41:48 +0530"
-  },
-  {
-    "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-    "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-    "source": "The Hacker News",
-    "pubDate": "Tue, 29 Dec 2026 21:41:45 +0530"
-  },
-  {
-    "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-    "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-    "source": "The Hacker News",
-    "pubDate": "Tue, 29 Dec 2026 21:37:53 +0530"
-  },
-  {
-    "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-    "source": "The Hacker News",
-    "pubDate": "Tue, 29 Dec 2026 18:16:39 +0530"
   },
   {
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
