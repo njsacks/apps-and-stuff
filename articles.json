@@ -1,5 +1,11 @@
 [
   {
+    "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+    "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+    "source": "The Hacker News",
+    "pubDate": "Wed, 30 Dec 2026 08:08:42 +0530"
+  },
+  {
     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
     "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
     "source": "The Hacker News",
@@ -22,12 +28,6 @@
     "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
     "source": "The Hacker News",
     "pubDate": "Tue, 29 Dec 2026 18:16:39 +0530"
-  },
-  {
-    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-    "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-    "source": "The Hacker News",
-    "pubDate": "Tue, 29 Dec 2026 18:01:15 +0530"
   },
   {
     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
