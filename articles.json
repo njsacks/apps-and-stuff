@@ -1,5 +1,11 @@
 [
   {
+    "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+    "source": "The Hacker News",
+    "pubDate": "Fri, 01 Jan 2027 07:33:26 +0530"
+  },
+  {
     "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
     "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
     "source": "The Hacker News",
@@ -22,12 +28,6 @@
     "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
     "source": "The Hacker News",
     "pubDate": "Thu, 31 Dec 2026 14:18:35 +0530"
-  },
-  {
-    "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-    "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-    "source": "The Hacker News",
-    "pubDate": "Thu, 31 Dec 2026 14:04:19 +0530"
   },
   {
     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
